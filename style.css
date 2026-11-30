@@ -308,3 +308,147 @@
     padding: 1.25rem 1.2rem;
   }
 }
+
+
+
+/* ===============================
+   MISE EN PRATIQUE / REALISATIONS
+   =============================== */
+
+.mise-en-pratique {
+  max-width: 900px;
+  margin: 3rem auto 0;
+  padding: 2.5rem 3rem;
+  background: linear-gradient(
+    180deg,
+    var(--sand-100),
+    var(--sand-50)
+  );
+  border: 1px solid var(--sand-300);
+  border-top: 3px solid var(--accent-gold);
+  border-radius: 1.5rem;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.045);
+}
+
+.mise-en-pratique-intro {
+  text-align: center;
+  margin-bottom: 2.5rem;
+}
+
+.mise-en-pratique-intro h3 {
+  font-family: 'Cinzel', serif;
+  font-size: 1.65rem;
+  letter-spacing: 0.04em;
+  margin: 0 0 1rem;
+  color: var(--ink-800);
+}
+
+.mise-en-pratique-intro p {
+  max-width: 680px;
+  margin: 0 auto;
+  color: var(--ink-600);
+  font-size: 1.1rem;
+}
+
+/* Liste des réalisations */
+
+.realisations {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+
+/* Chaque réalisation */
+
+.realisation {
+  padding: 1.75rem 2rem;
+  background: var(--sand-50);
+  border: 1px solid var(--sand-200);
+  border-left: 4px solid var(--accent-gold);
+  border-radius: 0.75rem;
+  box-shadow: 0 5px 18px rgba(0,0,0,0.025);
+}
+
+.realisation h4 {
+  font-family: 'Cinzel', serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--ink-800);
+  margin: 0 0 1rem;
+}
+
+.realisation p {
+  font-size: 1.08rem;
+  color: var(--ink-600);
+  margin-bottom: 1rem;
+}
+
+.realisation p:last-child {
+  margin-bottom: 0;
+}
+
+/* Détail des mécanismes concrets */
+
+.realisation-details {
+  margin-top: 1.25rem;
+  padding: 1.2rem 1.5rem;
+  background: linear-gradient(
+    135deg,
+    var(--sand-100),
+    var(--sand-50)
+  );
+  border: 1px solid var(--sand-200);
+  border-radius: 0.5rem;
+}
+
+.realisation-details h5 {
+  font-family: 'Cinzel', serif;
+  font-size: 0.95rem;
+  letter-spacing: 0.04em;
+  color: var(--ink-800);
+  margin: 0 0 0.75rem;
+}
+
+.realisation-details ul {
+  padding-left: 1.4rem;
+  margin: 0;
+  color: var(--ink-600);
+  font-size: 1.05rem;
+}
+
+.realisation-details li {
+  margin-bottom: 0.5rem;
+}
+
+.realisation-details li:last-child {
+  margin-bottom: 0;
+}
+
+/* Conclusion éventuelle */
+
+.mise-en-pratique-conclusion {
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--sand-300);
+  text-align: center;
+  font-style: italic;
+  color: var(--ink-600);
+  font-size: 1.1rem;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+  .mise-en-pratique {
+    padding: 2rem 1.25rem;
+    margin-top: 2rem;
+  }
+
+  .realisation {
+    padding: 1.4rem 1.2rem;
+  }
+
+  .realisation-details {
+    padding: 1rem;
+  }
+}
